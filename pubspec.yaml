@@ -1,8 +1,7 @@
 name: system_info_max
-description: A flutter plugin to get device (system) info including Random access memory (RAM).
-version: 0.0.6
-homepage:
-repository: https://github.com/SebghatYusuf/system_info_max
+description: Flutter 升级 3.35.7 之后，对 system_info_plus 插件的升级（After Flutter upgrade 3.35.7, the upgrade of system_info_plus plugins.）。
+version: 1.0.0
+homepage: https://github.com/HanQiGod/system_info_max
 
 environment:
   sdk: ">=2.15.1 <4.0.0"

@@ -2,6 +2,8 @@
 
 A Flutter plugin to get device Random Access Memory (RAM) size.
 
+# 技术支持邮箱(1539841933@qq.com)。
+
 ## Getting Started
 
 This project is a starting point for a Flutter

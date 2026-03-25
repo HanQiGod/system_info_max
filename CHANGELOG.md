@@ -1,24 +1,4 @@
-## 0.0.6
+## 1.0.0
 
-- Rename package and native plugin identifiers to the new package name.
+- Flutter 升级 3.35.7 之后，对 system_info_plus 插件的升级（After Flutter upgrade 3.35.7, the upgrade of system_info_plus plugins.）。
 
-## 0.0.1
-
-- TODO: initial release.
-- Update: readme.md
-- Support for Android and iOS
-
-## 0.0.2
-
-- Update Readme: add code example
-## 0.0.3
-
-- Update pubspec.yaml: Fix repository url
-
-## 0.0.4
-
-- Update pubspec.yaml & Add comments
-
-## 0.0.5
-
-- Fix: Add namespace to support new flutter versions. 
